@@ -49,8 +49,10 @@ curl -s https://challenge.cool.pp.ua/health
 默认 Compose 使用已经发布的 Docker Hub 镜像：
 
 ```text
-circling0635/challenge-gateway:2026.10.08
+circling0635/challenge-gateway:2026.12.07
 ```
+
+`2026.12.07` 修复当前 Turnstile 嵌套 ShadowRoot / iframe 布局、失效的第三方 DNS 覆盖，以及浏览器和代理 User-Agent 不一致的问题，保留 Cloudflyer 1.0.5 和原有依赖。实现与回归测试说明见 [Turnstile 兼容补丁](docker/cloudflyer/TURNSTILE_PATCH.md)。
 
 查看状态和日志：
 

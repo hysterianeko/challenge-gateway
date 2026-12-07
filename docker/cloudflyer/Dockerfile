@@ -19,6 +19,9 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
 
 RUN pip install --no-cache-dir "cloudflyer==1.0.5"
 
+COPY bypasser.py /usr/local/lib/python3.10/site-packages/cloudflyer/bypasser.py
+COPY instance.py /usr/local/lib/python3.10/site-packages/cloudflyer/instance.py
+
 COPY chromium-wrapper.sh /usr/local/bin/chromium-wrapper
 COPY entrypoint.sh /entrypoint.sh
 RUN chmod +x /usr/local/bin/chromium-wrapper /entrypoint.sh \

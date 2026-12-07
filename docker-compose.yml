@@ -1,6 +1,6 @@
 services:
   challenge:
-    image: ${CHALLENGE_IMAGE:-circling0635/challenge-gateway:2026.10.08}
+    image: ${CHALLENGE_IMAGE:-circling0635/challenge-gateway:2026.12.07}
     container_name: challenge
     restart: unless-stopped
     environment:

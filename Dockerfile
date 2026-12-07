@@ -36,6 +36,9 @@ RUN chmod +x /usr/local/bin/chromium-wrapper \
 COPY api/requirements.txt /app/requirements.txt
 RUN pip install --no-cache-dir "cloudflyer==1.0.5" -r /app/requirements.txt
 
+COPY docker/cloudflyer/bypasser.py /usr/local/lib/python3.10/site-packages/cloudflyer/bypasser.py
+COPY docker/cloudflyer/instance.py /usr/local/lib/python3.10/site-packages/cloudflyer/instance.py
+
 COPY api /app
 COPY supervisord.conf /etc/supervisor/conf.d/challenge.conf
 COPY docker/all-in-one/entrypoint.sh /entrypoint.sh

@@ -1,0 +1,6 @@
+# Preserve the deployed gateway's OCR models and other installed backends.
+ARG CLOUDFLYER_BASE_IMAGE=circling0635/challenge-gateway:2026.10.08
+FROM ${CLOUDFLYER_BASE_IMAGE}
+
+COPY docker/cloudflyer/bypasser.py /usr/local/lib/python3.10/site-packages/cloudflyer/bypasser.py
+COPY docker/cloudflyer/instance.py /usr/local/lib/python3.10/site-packages/cloudflyer/instance.py
